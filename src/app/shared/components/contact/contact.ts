@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { HireModalService } from '../../../core/services/hire-modal.service';
 
 @Component({
   selector: 'app-contact',
@@ -6,4 +7,10 @@ import { Component } from '@angular/core';
   templateUrl: './contact.html',
   styleUrl: './contact.scss',
 })
-export class Contact {}
+export class Contact {
+  private readonly hireModal = inject(HireModalService);
+
+  protected openHireModal(): void {
+    this.hireModal.open();
+  }
+}

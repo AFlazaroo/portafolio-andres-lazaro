@@ -1,0 +1,62 @@
+@if (visible()) {
+  <div
+    class="intro-overlay"
+    [class.is-leaving]="leaving()"
+    (click)="skip()"
+    role="status"
+    aria-label="Cargando portafolio de Andres Felipe Lazaro Orjuela"
+  >
+    <div class="ambient-glow"></div>
+
+    <div class="intro-center">
+      <h1 class="intro-name" aria-label="Andres Felipe Lazaro Orjuela">
+        @for (char of letters; track $index) {
+          <span
+            class="char"
+            [class.is-space]="char === ' '"
+            [style.--i]="$index"
+          >{{ char === ' ' ? '\u00A0' : char }}</span>
+        }
+      </h1>
+
+      <div class="intro-roles">
+        @for (role of roles; track role.label; let idx = $index) {
+          <span
+            class="role-item"
+            [class.is-bracketed]="role.bracketed"
+            [style.--r]="idx"
+          >
+            @if (role.bracketed) {
+              <span class="bracket">[</span>
+              <span class="role-text">{{ role.label }}</span>
+              <span class="bracket">]</span>
+            } @else {
+              <span class="role-text">{{ role.label }}</span>
+            }
+          </span>
+        }
+      </div>
+    </div>
+
+    <div class="reticle" aria-hidden="true">
+      <span class="reticle-ring"></span>
+      <span class="reticle-dot"></span>
+    </div>
+
+    <svg
+      class="wave-line"
+      viewBox="0 0 1440 220"
+      preserveAspectRatio="none"
+      aria-hidden="true"
+    >
+      <path
+        class="wave-path"
+        d="M-40,115 C220,30 430,195 720,115 C1010,35 1220,175 1480,85"
+      />
+    </svg>
+
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-fill"></div>
+    </div>
+  </div>
+}

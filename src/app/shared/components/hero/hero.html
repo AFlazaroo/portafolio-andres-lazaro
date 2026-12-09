@@ -1,21 +1,41 @@
-<section class="section hero">
+<section class="section hero" id="services">
   <div class="container hero-grid">
+    <div class="hero-content corner-frame">
+      <p class="subtitle">INGENIERO DE SISTEMAS</p>
+      <h1 class="title">ANDRES FELIPE LAZARO ORJUELA</h1>
+      <p class="description">
+        Desarrollo soluciones tecnológicas que conectan software, datos y automatización para resolver problemas reales de negocio. Tengo experiencia construyendo aplicaciones Full-Stack, integrando APIs y trabajando con bases de datos.
+      </p>
+      <p class="description">
+        Actualmente, estoy ampliando mi perfil hacia la ingeniería de datos y la inteligencia artificial, explorando tecnologías para el procesamiento de datos, la integración de modelos y el desarrollo de soluciones inteligentes.
+      </p>
+
+      <div class="hero-skills">
+        <p class="skills-label">Skills &amp; Tools</p>
+        <div class="skills-pills">
+          @for (skill of skills; track skill) {
+            <span class="skill-pill">{{ skill }}</span>
+          }
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <button type="button" class="btn-primary" (click)="openHireModal()">Contrátame</button>
+        <a
+          href="https://www.linkedin.com/in/lazaro-andres"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-outline"
+        >
+          LinkedIn
+        </a>
+      </div>
+    </div>
+
     <div class="hero-image-wrapper">
       <div class="image-glow"></div>
-      <img src="assets/images/profile.png" alt="Andrés Lázaro" class="hero-image"/>
-    </div>
-    <div class="hero-content">
-      <p class="subtitle">I'M DEVELOPER</p>
-      <h1 class="title">ANDRÉS LÁZARO</h1>
-      <p class="description">
-        Greetings, fellow digital explorers! I am Andrés, a passionate and innovative
-        developer dedicated to crafting immersive digital experiences. Welcome to my online abode.
-      </p>
-      <div class="hero-actions">
-        <button class="btn-primary">Hire Me</button>
-        <button class="btn-outline">
-          <span class="icon">▶</span> Play Video
-        </button>
+      <div class="hero-image-card">
+        <img src="profile_studio.webp" alt="Andres Felipe Lazaro Orjuela" class="hero-image" />
       </div>
     </div>
   </div>

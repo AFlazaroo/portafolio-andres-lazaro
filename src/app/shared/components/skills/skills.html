@@ -1,51 +1,41 @@
 <section class="section skills" id="about">
   <div class="container skills-grid">
     <div class="skills-info">
-      <h2>More <span class="text-accent">About</span> Me</h2>
+      <h2>Sobre <span class="text-accent">Mí</span></h2>
+      <p class="mb-1">
+        Egresado de Ingeniería de Sistemas de la Universidad El Bosque de Bogotá (materias finalizadas, en espera de grado en el mes de febrero), con más de tres años de experiencia en desarrollo de software Full-Stack, desempeñando funciones tanto en desarrollo de software como en soporte técnico, operación e infraestructura.
+      </p>
       <p class="mb-2">
-        Greetings, fellow digital explorers! I am Andrés, a passionate and innovative
-        developer dedicated to crafting immersive digital experiences.
+        Actualmente me encuentro en búsqueda de una vacante como Desarrollador de Software, Ingeniero de Datos o AI Engineer, además de realizar trabajos tipo freelance para aportar con soluciones robustas, ingeniería de datos e inteligencia artificial.
       </p>
       <div class="stats-grid">
         <div class="stat-item">
           <span class="stat-number">3+</span>
-          <span class="stat-label">Years Experience</span>
+          <span class="stat-label">Años de Experiencia</span>
         </div>
         <div class="stat-item">
-          <span class="stat-number">20+</span>
-          <span class="stat-label">Project Complete</span>
+          <span class="stat-number">2</span>
+          <span class="stat-label">Certificaciones Oracle</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Certificaciones en Ingeniería de Datos</span>
         </div>
       </div>
     </div>
     <div class="skills-bars">
-      <h3>My Skills</h3>
-      <div class="skill-bar">
-        <div class="skill-info">
-          <span>Frontend (Angular)</span>
-          <span>90%</span>
+      <h3>Habilidades Clave</h3>
+      @for (skill of skillBars; track skill.name) {
+        <div class="skill-bar">
+          <div class="skill-info">
+            <span>{{ skill.name }}</span>
+            <span>{{ skill.level }}%</span>
+          </div>
+          <div class="progress-bg">
+            <div class="progress-fill" [style.width.%]="skill.level"></div>
+          </div>
         </div>
-        <div class="progress-bg">
-          <div class="progress-fill" style="width: 90%"></div>
-        </div>
-      </div>
-      <div class="skill-bar">
-        <div class="skill-info">
-          <span>Backend Architecture</span>
-          <span>85%</span>
-        </div>
-        <div class="progress-bg">
-          <div class="progress-fill" style="width: 85%"></div>
-        </div>
-      </div>
-      <div class="skill-bar">
-        <div class="skill-info">
-          <span>UI/UX Design</span>
-          <span>75%</span>
-        </div>
-        <div class="progress-bg">
-          <div class="progress-fill" style="width: 75%"></div>
-        </div>
-      </div>
+      }
     </div>
   </div>
 </section>

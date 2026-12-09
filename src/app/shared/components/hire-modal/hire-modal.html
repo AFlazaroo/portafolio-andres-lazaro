@@ -1,0 +1,47 @@
+@if (hireModal.isOpen()) {
+  <div class="modal-backdrop" (click)="close()" role="dialog" aria-modal="true" aria-labelledby="hire-modal-title">
+    <div class="modal-card" (click)="$event.stopPropagation()">
+      <button type="button" class="modal-close" (click)="close()" aria-label="Cerrar ventana">
+        &times;
+      </button>
+
+      <p class="modal-eyebrow">CONECTEMOS</p>
+      <h3 id="hire-modal-title" class="modal-title">¿Cómo prefieres contactarme?</h3>
+      <p class="modal-subtitle">
+        Elige el medio que prefieras para conversar sobre una vacante o proyecto freelance.
+      </p>
+
+      <div class="modal-options">
+        <a
+          [href]="whatsappUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="option-card option-whatsapp"
+          (click)="close()"
+        >
+          <span class="option-icon" aria-hidden="true">💬</span>
+          <span class="option-body">
+            <span class="option-label">WhatsApp</span>
+            <span class="option-detail">+57 313 325 9753</span>
+          </span>
+          <span class="option-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+
+        <a
+          [href]="emailUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="option-card option-email"
+          (click)="close()"
+        >
+          <span class="option-icon" aria-hidden="true">✉️</span>
+          <span class="option-body">
+            <span class="option-label">Correo electrónico (Gmail)</span>
+            <span class="option-detail">andreslazaro20188&#64;gmail.com</span>
+          </span>
+          <span class="option-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+}

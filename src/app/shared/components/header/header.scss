@@ -16,9 +16,14 @@
 }
 
 .logo {
-  font-size: 1.5rem;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
   font-weight: 700;
   color: var(--text-main);
+}
+
+.logo-role {
+  font-weight: 500;
+  color: var(--accent-green);
 }
 
 .nav ul {

@@ -16,6 +16,23 @@
   color: var(--text-muted);
 }
 
+.footer-actions {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  align-items: center;
+}
+
+.contact-link {
+  color: var(--accent-green);
+  transition: var(--transition);
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
 .footer-newsletter h4 {
   font-size: 1.25rem;
   margin-bottom: 0.5rem;
