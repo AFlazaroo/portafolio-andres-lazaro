@@ -11,11 +11,11 @@ export class IntroLoader implements OnInit, OnDestroy {
   private readonly platformId = inject(PLATFORM_ID);
   private readonly isBrowser = isPlatformBrowser(this.platformId);
 
-  protected readonly letters = Array.from('Andres Felipe Lazaro Orjuela');
+  protected readonly letters = Array.from('Andrés Felipe Lázaro Orjuela');
   protected readonly roles = [
-    { label: 'Developer', bracketed: true },
-    { label: 'Ingeniero', bracketed: false },
+    { label: 'Ingeniero de Sistemas', bracketed: true },
     { label: 'Full-Stack', bracketed: false },
+    { label: 'Data & AI', bracketed: false },
   ];
 
   protected readonly visible = signal(true);
